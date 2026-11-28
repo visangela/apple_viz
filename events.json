@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T00:26:02.612Z",
+  "syncedAt": "2026-11-28T22:43:26.224Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -38,12 +38,12 @@
       "product": "iPhone",
       "event": "rumor",
       "date": null,
-      "chip": "A19",
-      "model": "iPhone 18 Pro / Duo",
-      "summary": "文章展望 2027 年 iPhone 路线图，提及 iPhone 18 Pro 与 Duo 之后的后续机型。",
-      "link": "https://9to5mac.com/2026/11/21/heres-what-next-years-iphone-lineup-will-look-like/",
+      "chip": null,
+      "model": "iPhone Duo",
+      "summary": "iPhone Duo 与三星 Galaxy Z Fold 8 对比，分析各自优势，涉及苹果折叠屏 iPhone 传闻",
+      "link": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
       "sourceName": "9to5Mac",
-      "pubDate": "2026-11-21T19:35:44.000Z"
+      "pubDate": "2026-11-28T19:44:43.000Z"
     },
     {
       "product": "Apple Watch",
