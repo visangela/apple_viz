@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-01T07:36:16.501Z",
+  "syncedAt": "2026-12-02T14:23:13.903Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -66,6 +66,17 @@
       "link": "https://9to5mac.com/2026/11/25/daily-november-25-2026/",
       "sourceName": "9to5Mac",
       "pubDate": "2026-11-25T23:46:20.000Z"
+    },
+    {
+      "product": "iPad Air",
+      "event": "rumor",
+      "date": null,
+      "chip": null,
+      "model": null,
+      "summary": "京东方未等苹果批准即开始生产 OLED iPad Air 显示屏，属供应链传闻",
+      "link": "https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval/",
+      "sourceName": "9to5Mac",
+      "pubDate": "2026-12-02T12:52:33.000Z"
     }
   ],
   "articleCount": 8
