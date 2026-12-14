@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T06:49:20.174Z",
+  "syncedAt": "2026-12-14T06:59:56.000Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -77,6 +77,17 @@
       "link": "https://9to5mac.com/2026/12/02/chinas-boe-starts-making-oled-ipad-air-displays-without-waiting-for-apples-approval/",
       "sourceName": "9to5Mac",
       "pubDate": "2026-12-02T12:52:33.000Z"
+    },
+    {
+      "product": "Apple Watch",
+      "event": "rumor",
+      "date": null,
+      "chip": null,
+      "model": null,
+      "summary": "报道称苹果计划在2027年推出多款Apple Watch重新设计，并重思考watchOS。",
+      "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+      "sourceName": "9to5Mac",
+      "pubDate": "2026-12-13T15:24:39.000Z"
     }
   ],
   "articleCount": 8
