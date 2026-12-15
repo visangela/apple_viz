@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T06:59:56.000Z",
+  "syncedAt": "2026-12-15T13:15:12.828Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -88,6 +88,17 @@
       "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
       "sourceName": "9to5Mac",
       "pubDate": "2026-12-13T15:24:39.000Z"
+    },
+    {
+      "product": "Mac mini",
+      "event": "released",
+      "date": "2026-12",
+      "chip": "M6",
+      "model": null,
+      "summary": "首批美国制造的 Mac mini 已开始向客户发货",
+      "link": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+      "sourceName": "9to5Mac",
+      "pubDate": "2026-12-15T12:15:51.000Z"
     }
   ],
   "articleCount": 8
