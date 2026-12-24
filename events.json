@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T21:01:08.058Z",
+  "syncedAt": "2026-12-24T20:59:30.223Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -39,11 +39,11 @@
       "event": "rumor",
       "date": null,
       "chip": null,
-      "model": "iPhone Duo",
-      "summary": "Channels 应用更新加入对 iPhone Duo 的支持，暗示该新机型存在",
-      "link": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
+      "model": "iPhone 18 / 18e",
+      "summary": "曝光 iPhone 18 与 iPhone 18e 极简设计外观，属传闻爆料，未提及发布年月与芯片",
+      "link": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
       "sourceName": "9to5Mac",
-      "pubDate": "2026-12-18T19:45:46.000Z"
+      "pubDate": "2026-12-24T12:53:40.000Z"
     },
     {
       "product": "Apple Watch",
