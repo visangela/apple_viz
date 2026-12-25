@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T20:59:30.223Z",
+  "syncedAt": "2026-12-25T21:03:55.589Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -39,11 +39,11 @@
       "event": "rumor",
       "date": null,
       "chip": null,
-      "model": "iPhone 18 / 18e",
-      "summary": "曝光 iPhone 18 与 iPhone 18e 极简设计外观，属传闻爆料，未提及发布年月与芯片",
-      "link": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
+      "model": null,
+      "summary": "爆料称 iPhone 20 Pro 将采用四曲面玻璃设计，泄露图展示其外观传闻",
+      "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
       "sourceName": "9to5Mac",
-      "pubDate": "2026-12-24T12:53:40.000Z"
+      "pubDate": "2026-12-25T01:33:46.000Z"
     },
     {
       "product": "Apple Watch",
