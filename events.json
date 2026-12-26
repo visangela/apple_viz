@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T21:03:55.589Z",
+  "syncedAt": "2026-12-26T19:54:10.073Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -39,11 +39,11 @@
       "event": "rumor",
       "date": null,
       "chip": null,
-      "model": null,
-      "summary": "爆料称 iPhone 20 Pro 将采用四曲面玻璃设计，泄露图展示其外观传闻",
-      "link": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "model": "iPhone 20 Pro",
+      "summary": "回顾 Project Bongo，传闻固态按键或最终在 iPhone 20 Pro 上首次亮相",
+      "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
       "sourceName": "9to5Mac",
-      "pubDate": "2026-12-25T01:33:46.000Z"
+      "pubDate": "2026-12-26T18:53:27.000Z"
     },
     {
       "product": "Apple Watch",
@@ -110,6 +110,17 @@
       "link": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
       "sourceName": "9to5Mac",
       "pubDate": "2026-12-18T18:23:30.000Z"
+    },
+    {
+      "product": "MacBook Pro",
+      "event": "released",
+      "date": "2026-12",
+      "chip": "M6",
+      "model": null,
+      "summary": "苹果推出首款触屏 MacBook，文章分析其余机型何时跟进触屏设计",
+      "link": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+      "sourceName": "9to5Mac",
+      "pubDate": "2026-12-26T15:50:20.000Z"
     }
   ],
   "articleCount": 8
