@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T21:59:34.338Z",
+  "syncedAt": "2026-12-30T21:47:12.006Z",
   "events": [
     {
       "product": "MacBook Pro",
@@ -39,11 +39,11 @@
       "event": "rumor",
       "date": null,
       "chip": null,
-      "model": "iPhone 20 Pro",
-      "summary": "回顾 Project Bongo，传闻固态按键或最终在 iPhone 20 Pro 上首次亮相",
-      "link": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "model": null,
+      "summary": "传闻称 iOS 28 明年将为 iPhone 带来三项新功能",
+      "link": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
       "sourceName": "9to5Mac",
-      "pubDate": "2026-12-26T18:53:27.000Z"
+      "pubDate": "2026-12-30T19:45:59.000Z"
     },
     {
       "product": "Apple Watch",
